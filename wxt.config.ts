@@ -4,6 +4,9 @@ import { defineConfig } from 'wxt';
 // description/version are pulled from package.json; name is overridden here
 // because the package name is kebab-case and not a good display name.
 export default defineConfig({
+  // Visible folder instead of WXT's default hidden `.output`, so it shows up
+  // in Finder and in the browser's "Load unpacked" dialog.
+  outDir: 'output',
   // Use the Mozilla webextension-polyfill so `browser.*` works
   // consistently across Chrome, Edge and Firefox.
   extensionApi: 'webextension-polyfill',

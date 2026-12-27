@@ -4,5 +4,5 @@
 # WXT / Node
 node_modules/
 .wxt/
-.output/
+output/
 *.zip
