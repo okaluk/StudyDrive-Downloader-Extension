@@ -29,7 +29,5 @@ jobs:
         uses: actions/upload-artifact@v7
         with:
           name: extension-zips
-          path: .output/*.zip
+          path: output/*.zip
           if-no-files-found: error
-          # .output is a dotted dir; upload-artifact skips hidden paths otherwise.
-          include-hidden-files: true

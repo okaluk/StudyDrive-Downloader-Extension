@@ -141,11 +141,11 @@ npm install
 npm run dev            # live-reload dev build (Chrome)
 npm run dev:firefox    # live-reload dev build (Firefox)
 npm run build:all      # production build: chrome + firefox + edge
-npm run zip:all        # packaged .zip artifacts in .output/
+npm run zip:all        # packaged .zip artifacts in output/
 npm run compile        # type check
 ```
 
-Load a dev build via **Load unpacked** pointing at `.output/chrome-mv3` (or the
+Load a dev build via **Load unpacked** pointing at `output/chrome-mv3` (or the
 matching browser directory).
 
 ### Releasing

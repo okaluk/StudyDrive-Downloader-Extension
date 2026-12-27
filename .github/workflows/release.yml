@@ -37,14 +37,14 @@ jobs:
         run: npm run zip:all
 
       # WXT names zips with the version (e.g. ...-2.0.0-chrome.zip) and writes
-      # them to the dotted .output dir. Copy to browser-named files in a plain
-      # dist/ dir so the release assets have stable names and no hidden paths.
+      # them to output/. Copy to browser-named files in dist/ so the release
+      # assets have stable names.
       - name: Stage release assets
         run: |
           mkdir -p dist
-          cp .output/*-chrome.zip dist/studydrive-downloader-chrome.zip
-          cp .output/*-firefox.zip dist/studydrive-downloader-firefox.zip
-          cp .output/*-edge.zip dist/studydrive-downloader-edge.zip
+          cp output/*-chrome.zip dist/studydrive-downloader-chrome.zip
+          cp output/*-firefox.zip dist/studydrive-downloader-firefox.zip
+          cp output/*-edge.zip dist/studydrive-downloader-edge.zip
 
       # This workflow OWNS release creation. Do NOT pre-create the release in
       # the GitHub UI (or click "Generate release notes") — the notes are
